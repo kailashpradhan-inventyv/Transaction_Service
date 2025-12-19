@@ -1,0 +1,10 @@
+{
+  "logger": {
+    "logFileSize": 17408,
+    "roller_max_count": 999,
+    "roller_filepath_pattern": "logs/LogsFiles/All-Logs_{}.log",
+    "roller_base_start": 1,
+    "all_logs_common_file_path": "logs/step/All-Logs.log"
+  },
+  "port": 3000
+}

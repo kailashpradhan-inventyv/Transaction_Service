@@ -1,0 +1,24 @@
+[package]
+name = "transaction-service"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.33.0", features = ["macros", "fs","rt-multi-thread"] }
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.140"                                      #serialize, deserilize
+log4rs = "1.3.0"
+log = "0.4.26"
+config = "0.15.9"
+lazy_static = "1.5.0"                                         #static declaration
+chrono = {version= "0.4.40",features = ["unstable-locales"]}
+dotenv = "0.15.0"
+reqwest = { version = "0.12.14", features = ["blocking", "json"] }
+axum = { version = "0.8.1", features = ["macros"] }
+tower-http = { version = "0.5", features = [ "compression-gzip", "cors"] }
+futures = "0.3.31"
+async-trait = "0.1.73"                                      #async fn in traits for features
+tower = { version = "0.4.13", features = ["full"]}
+# octocrab = "0.44.1"
+# indexmap = { version = "2.7.1", features = ["serde"] }
+
